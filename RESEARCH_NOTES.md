@@ -1,6 +1,6 @@
 # 🔬 Research & Engineering Notes: kueue
 
-- **Date**: 2026-11-02 21:00:24
+- **Date**: 2026-12-01 21:20:07
 - **Branch**: `research/notes`
 - **Upstream Repository**: [kubernetes-sigs/kueue](https://github.com/kubernetes-sigs/kueue)
 - **Stargazers**: ★ 2969
